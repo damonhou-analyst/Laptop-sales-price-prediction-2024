@@ -1,0 +1,61 @@
+---
+title: "Group 6 - Final Report"
+date: today
+author: Ren_Zhong Liu
+execute:
+  echo: false
+format:
+ pdf:
+    keep-tex: true
+    include-in-header:
+      - text: |
+         \usepackage{setspace,relsize}
+mainfont: "Times New Roman"
+toc: true
+---
+
+Install the required library before running the "Laptop_FinalReport_0616.qmd"
+
+## R
+
+```{r}
+install.packages("Hmisc")
+install.packages("table1")
+install.packages("readr")
+install.packages("mice")
+install.packages("dplyr")
+install.packages("tidyselect")
+install.packages("DataExplorer")
+install.packages("ggplot2")
+install.packages("reshape2")
+install.packages("gridExtra")
+install.packages("gt")
+install.packages("reticulate")
+install.packages("summarytools")
+install.packages("caret")
+install.packages("e1071")
+install.packages("randomForest")
+install.packages("xgboost")
+install.packages("lightgbm")
+```
+
+## Python
+
+```{python}
+# Create and activate a new virtual environment
+!python -m venv myenv
+!source myenv/bin/activate  # On Windows use `myenv\Scripts\activate`
+
+# Upgrade pip
+!pip install --upgrade pip
+
+# Install specific versions to ensure compatibility
+!pip install numpy==1.22.0
+!pip install catboost==1.0.3
+!pip install pandas==1.3.0
+!pip install scikit-learn==0.24.2
+!pip install shap==0.39.0
+!pip install matplotlib==3.4.2
+!pip install torch
+!pip install ipython
+```
